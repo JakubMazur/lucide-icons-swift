@@ -164,7 +164,9 @@ extension Lucide {
   public static let `banknote`: NSImage = Bundle.module.image(forResource: "banknote")!
   public static let `barcode`: NSImage = Bundle.module.image(forResource: "barcode")!
   public static let `barrel`: NSImage = Bundle.module.image(forResource: "barrel")!
+  public static let `baseball`: NSImage = Bundle.module.image(forResource: "baseball")!
   public static let `baseline`: NSImage = Bundle.module.image(forResource: "baseline")!
+  public static let `basketball`: NSImage = Bundle.module.image(forResource: "basketball")!
   public static let `bath`: NSImage = Bundle.module.image(forResource: "bath")!
   public static let `batteryCharging`: NSImage = Bundle.module.image(forResource: "battery-charging")!
   public static let `batteryExclamationPoint`: NSImage = Bundle.module.image(forResource: "battery-exclamation-point")!
@@ -173,6 +175,7 @@ extension Lucide {
   public static let `batteryMedium`: NSImage = Bundle.module.image(forResource: "battery-medium")!
   public static let `batteryPlus`: NSImage = Bundle.module.image(forResource: "battery-plus")!
   public static let `battery`: NSImage = Bundle.module.image(forResource: "battery")!
+  public static let `beachBall`: NSImage = Bundle.module.image(forResource: "beach-ball")!
   public static let `beaker`: NSImage = Bundle.module.image(forResource: "beaker")!
   public static let `beanOff`: NSImage = Bundle.module.image(forResource: "bean-off")!
   public static let `bean`: NSImage = Bundle.module.image(forResource: "bean")!
@@ -259,6 +262,7 @@ extension Lucide {
   public static let `bottleWine`: NSImage = Bundle.module.image(forResource: "bottle-wine")!
   public static let `bowArrow`: NSImage = Bundle.module.image(forResource: "bow-arrow")!
   public static let `bowlChopsticks`: NSImage = Bundle.module.image(forResource: "bowl-chopsticks")!
+  public static let `bowling`: NSImage = Bundle.module.image(forResource: "bowling")!
   public static let `boxDashed`: NSImage = Bundle.module.image(forResource: "box-dashed")!
   public static let `box`: NSImage = Bundle.module.image(forResource: "box")!
   public static let `boxesLinked`: NSImage = Bundle.module.image(forResource: "boxes-linked")!
@@ -864,6 +868,8 @@ extension Lucide {
   public static let `folderX`: NSImage = Bundle.module.image(forResource: "folder-x")!
   public static let `folder`: NSImage = Bundle.module.image(forResource: "folder")!
   public static let `folders`: NSImage = Bundle.module.image(forResource: "folders")!
+  public static let `footballHelmet`: NSImage = Bundle.module.image(forResource: "football-helmet")!
+  public static let `football`: NSImage = Bundle.module.image(forResource: "football")!
   public static let `footprints`: NSImage = Bundle.module.image(forResource: "footprints")!
   public static let `forklift`: NSImage = Bundle.module.image(forResource: "forklift")!
   public static let `form`: NSImage = Bundle.module.image(forResource: "form")!
@@ -922,6 +928,7 @@ extension Lucide {
   public static let `globeX`: NSImage = Bundle.module.image(forResource: "globe-x")!
   public static let `globe`: NSImage = Bundle.module.image(forResource: "globe")!
   public static let `goal`: NSImage = Bundle.module.image(forResource: "goal")!
+  public static let `golfBall`: NSImage = Bundle.module.image(forResource: "golf-ball")!
   public static let `gpu`: NSImage = Bundle.module.image(forResource: "gpu")!
   public static let `graduationCap`: NSImage = Bundle.module.image(forResource: "graduation-cap")!
   public static let `grape`: NSImage = Bundle.module.image(forResource: "grape")!
@@ -1010,6 +1017,7 @@ extension Lucide {
   public static let `houses`: NSImage = Bundle.module.image(forResource: "houses")!
   public static let `iceCreamBowl`: NSImage = Bundle.module.image(forResource: "ice-cream-bowl")!
   public static let `iceCreamCone`: NSImage = Bundle.module.image(forResource: "ice-cream-cone")!
+  public static let `iceSkate`: NSImage = Bundle.module.image(forResource: "ice-skate")!
   public static let `idCardLanyard`: NSImage = Bundle.module.image(forResource: "id-card-lanyard")!
   public static let `idCard`: NSImage = Bundle.module.image(forResource: "id-card")!
   public static let `imageDown`: NSImage = Bundle.module.image(forResource: "image-down")!
@@ -1654,6 +1662,7 @@ extension Lucide {
   public static let `shrink`: NSImage = Bundle.module.image(forResource: "shrink")!
   public static let `shrub`: NSImage = Bundle.module.image(forResource: "shrub")!
   public static let `shuffle`: NSImage = Bundle.module.image(forResource: "shuffle")!
+  public static let `shuttlecock`: NSImage = Bundle.module.image(forResource: "shuttlecock")!
   public static let `sigma`: NSImage = Bundle.module.image(forResource: "sigma")!
   public static let `signalHigh`: NSImage = Bundle.module.image(forResource: "signal-high")!
   public static let `signalLow`: NSImage = Bundle.module.image(forResource: "signal-low")!
@@ -1901,6 +1910,7 @@ extension Lucide {
   public static let `tableOfContents`: NSImage = Bundle.module.image(forResource: "table-of-contents")!
   public static let `tableProperties`: NSImage = Bundle.module.image(forResource: "table-properties")!
   public static let `tableRowsSplit`: NSImage = Bundle.module.image(forResource: "table-rows-split")!
+  public static let `tableTennis`: NSImage = Bundle.module.image(forResource: "table-tennis")!
   public static let `table`: NSImage = Bundle.module.image(forResource: "table")!
   public static let `tabletSmartphone`: NSImage = Bundle.module.image(forResource: "tablet-smartphone")!
   public static let `tablet`: NSImage = Bundle.module.image(forResource: "tablet")!
@@ -1917,6 +1927,7 @@ extension Lucide {
   public static let `tangent`: NSImage = Bundle.module.image(forResource: "tangent")!
   public static let `target`: NSImage = Bundle.module.image(forResource: "target")!
   public static let `telescope`: NSImage = Bundle.module.image(forResource: "telescope")!
+  public static let `tennisBall`: NSImage = Bundle.module.image(forResource: "tennis-ball")!
   public static let `tentTree`: NSImage = Bundle.module.image(forResource: "tent-tree")!
   public static let `tent`: NSImage = Bundle.module.image(forResource: "tent")!
   public static let `terminal`: NSImage = Bundle.module.image(forResource: "terminal")!

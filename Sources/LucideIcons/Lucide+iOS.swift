@@ -164,7 +164,9 @@ extension Lucide {
   public static let `banknote`: UIImage = UIImage(named: "banknote", in: Bundle.module, compatibleWith: nil)!
   public static let `barcode`: UIImage = UIImage(named: "barcode", in: Bundle.module, compatibleWith: nil)!
   public static let `barrel`: UIImage = UIImage(named: "barrel", in: Bundle.module, compatibleWith: nil)!
+  public static let `baseball`: UIImage = UIImage(named: "baseball", in: Bundle.module, compatibleWith: nil)!
   public static let `baseline`: UIImage = UIImage(named: "baseline", in: Bundle.module, compatibleWith: nil)!
+  public static let `basketball`: UIImage = UIImage(named: "basketball", in: Bundle.module, compatibleWith: nil)!
   public static let `bath`: UIImage = UIImage(named: "bath", in: Bundle.module, compatibleWith: nil)!
   public static let `batteryCharging`: UIImage = UIImage(named: "battery-charging", in: Bundle.module, compatibleWith: nil)!
   public static let `batteryExclamationPoint`: UIImage = UIImage(named: "battery-exclamation-point", in: Bundle.module, compatibleWith: nil)!
@@ -173,6 +175,7 @@ extension Lucide {
   public static let `batteryMedium`: UIImage = UIImage(named: "battery-medium", in: Bundle.module, compatibleWith: nil)!
   public static let `batteryPlus`: UIImage = UIImage(named: "battery-plus", in: Bundle.module, compatibleWith: nil)!
   public static let `battery`: UIImage = UIImage(named: "battery", in: Bundle.module, compatibleWith: nil)!
+  public static let `beachBall`: UIImage = UIImage(named: "beach-ball", in: Bundle.module, compatibleWith: nil)!
   public static let `beaker`: UIImage = UIImage(named: "beaker", in: Bundle.module, compatibleWith: nil)!
   public static let `beanOff`: UIImage = UIImage(named: "bean-off", in: Bundle.module, compatibleWith: nil)!
   public static let `bean`: UIImage = UIImage(named: "bean", in: Bundle.module, compatibleWith: nil)!
@@ -259,6 +262,7 @@ extension Lucide {
   public static let `bottleWine`: UIImage = UIImage(named: "bottle-wine", in: Bundle.module, compatibleWith: nil)!
   public static let `bowArrow`: UIImage = UIImage(named: "bow-arrow", in: Bundle.module, compatibleWith: nil)!
   public static let `bowlChopsticks`: UIImage = UIImage(named: "bowl-chopsticks", in: Bundle.module, compatibleWith: nil)!
+  public static let `bowling`: UIImage = UIImage(named: "bowling", in: Bundle.module, compatibleWith: nil)!
   public static let `boxDashed`: UIImage = UIImage(named: "box-dashed", in: Bundle.module, compatibleWith: nil)!
   public static let `box`: UIImage = UIImage(named: "box", in: Bundle.module, compatibleWith: nil)!
   public static let `boxesLinked`: UIImage = UIImage(named: "boxes-linked", in: Bundle.module, compatibleWith: nil)!
@@ -864,6 +868,8 @@ extension Lucide {
   public static let `folderX`: UIImage = UIImage(named: "folder-x", in: Bundle.module, compatibleWith: nil)!
   public static let `folder`: UIImage = UIImage(named: "folder", in: Bundle.module, compatibleWith: nil)!
   public static let `folders`: UIImage = UIImage(named: "folders", in: Bundle.module, compatibleWith: nil)!
+  public static let `footballHelmet`: UIImage = UIImage(named: "football-helmet", in: Bundle.module, compatibleWith: nil)!
+  public static let `football`: UIImage = UIImage(named: "football", in: Bundle.module, compatibleWith: nil)!
   public static let `footprints`: UIImage = UIImage(named: "footprints", in: Bundle.module, compatibleWith: nil)!
   public static let `forklift`: UIImage = UIImage(named: "forklift", in: Bundle.module, compatibleWith: nil)!
   public static let `form`: UIImage = UIImage(named: "form", in: Bundle.module, compatibleWith: nil)!
@@ -922,6 +928,7 @@ extension Lucide {
   public static let `globeX`: UIImage = UIImage(named: "globe-x", in: Bundle.module, compatibleWith: nil)!
   public static let `globe`: UIImage = UIImage(named: "globe", in: Bundle.module, compatibleWith: nil)!
   public static let `goal`: UIImage = UIImage(named: "goal", in: Bundle.module, compatibleWith: nil)!
+  public static let `golfBall`: UIImage = UIImage(named: "golf-ball", in: Bundle.module, compatibleWith: nil)!
   public static let `gpu`: UIImage = UIImage(named: "gpu", in: Bundle.module, compatibleWith: nil)!
   public static let `graduationCap`: UIImage = UIImage(named: "graduation-cap", in: Bundle.module, compatibleWith: nil)!
   public static let `grape`: UIImage = UIImage(named: "grape", in: Bundle.module, compatibleWith: nil)!
@@ -1010,6 +1017,7 @@ extension Lucide {
   public static let `houses`: UIImage = UIImage(named: "houses", in: Bundle.module, compatibleWith: nil)!
   public static let `iceCreamBowl`: UIImage = UIImage(named: "ice-cream-bowl", in: Bundle.module, compatibleWith: nil)!
   public static let `iceCreamCone`: UIImage = UIImage(named: "ice-cream-cone", in: Bundle.module, compatibleWith: nil)!
+  public static let `iceSkate`: UIImage = UIImage(named: "ice-skate", in: Bundle.module, compatibleWith: nil)!
   public static let `idCardLanyard`: UIImage = UIImage(named: "id-card-lanyard", in: Bundle.module, compatibleWith: nil)!
   public static let `idCard`: UIImage = UIImage(named: "id-card", in: Bundle.module, compatibleWith: nil)!
   public static let `imageDown`: UIImage = UIImage(named: "image-down", in: Bundle.module, compatibleWith: nil)!
@@ -1654,6 +1662,7 @@ extension Lucide {
   public static let `shrink`: UIImage = UIImage(named: "shrink", in: Bundle.module, compatibleWith: nil)!
   public static let `shrub`: UIImage = UIImage(named: "shrub", in: Bundle.module, compatibleWith: nil)!
   public static let `shuffle`: UIImage = UIImage(named: "shuffle", in: Bundle.module, compatibleWith: nil)!
+  public static let `shuttlecock`: UIImage = UIImage(named: "shuttlecock", in: Bundle.module, compatibleWith: nil)!
   public static let `sigma`: UIImage = UIImage(named: "sigma", in: Bundle.module, compatibleWith: nil)!
   public static let `signalHigh`: UIImage = UIImage(named: "signal-high", in: Bundle.module, compatibleWith: nil)!
   public static let `signalLow`: UIImage = UIImage(named: "signal-low", in: Bundle.module, compatibleWith: nil)!
@@ -1901,6 +1910,7 @@ extension Lucide {
   public static let `tableOfContents`: UIImage = UIImage(named: "table-of-contents", in: Bundle.module, compatibleWith: nil)!
   public static let `tableProperties`: UIImage = UIImage(named: "table-properties", in: Bundle.module, compatibleWith: nil)!
   public static let `tableRowsSplit`: UIImage = UIImage(named: "table-rows-split", in: Bundle.module, compatibleWith: nil)!
+  public static let `tableTennis`: UIImage = UIImage(named: "table-tennis", in: Bundle.module, compatibleWith: nil)!
   public static let `table`: UIImage = UIImage(named: "table", in: Bundle.module, compatibleWith: nil)!
   public static let `tabletSmartphone`: UIImage = UIImage(named: "tablet-smartphone", in: Bundle.module, compatibleWith: nil)!
   public static let `tablet`: UIImage = UIImage(named: "tablet", in: Bundle.module, compatibleWith: nil)!
@@ -1917,6 +1927,7 @@ extension Lucide {
   public static let `tangent`: UIImage = UIImage(named: "tangent", in: Bundle.module, compatibleWith: nil)!
   public static let `target`: UIImage = UIImage(named: "target", in: Bundle.module, compatibleWith: nil)!
   public static let `telescope`: UIImage = UIImage(named: "telescope", in: Bundle.module, compatibleWith: nil)!
+  public static let `tennisBall`: UIImage = UIImage(named: "tennis-ball", in: Bundle.module, compatibleWith: nil)!
   public static let `tentTree`: UIImage = UIImage(named: "tent-tree", in: Bundle.module, compatibleWith: nil)!
   public static let `tent`: UIImage = UIImage(named: "tent", in: Bundle.module, compatibleWith: nil)!
   public static let `terminal`: UIImage = UIImage(named: "terminal", in: Bundle.module, compatibleWith: nil)!
