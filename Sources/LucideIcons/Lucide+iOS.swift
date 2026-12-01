@@ -8,7 +8,6 @@ extension Lucide {
   public static let `aArrowDown`: UIImage = UIImage(named: "a-arrow-down", in: Bundle.module, compatibleWith: nil)!
   public static let `aArrowUp`: UIImage = UIImage(named: "a-arrow-up", in: Bundle.module, compatibleWith: nil)!
   public static let `aLargeSmall`: UIImage = UIImage(named: "a-large-small", in: Bundle.module, compatibleWith: nil)!
-  public static let `accessibility`: UIImage = UIImage(named: "accessibility", in: Bundle.module, compatibleWith: nil)!
   public static let `activity`: UIImage = UIImage(named: "activity", in: Bundle.module, compatibleWith: nil)!
   public static let `ad`: UIImage = UIImage(named: "ad", in: Bundle.module, compatibleWith: nil)!
   public static let `airVent`: UIImage = UIImage(named: "air-vent", in: Bundle.module, compatibleWith: nil)!
@@ -52,9 +51,11 @@ extension Lucide {
   public static let `aperture`: UIImage = UIImage(named: "aperture", in: Bundle.module, compatibleWith: nil)!
   public static let `appWindowMacMinus`: UIImage = UIImage(named: "app-window-mac-minus", in: Bundle.module, compatibleWith: nil)!
   public static let `appWindowMacPlus`: UIImage = UIImage(named: "app-window-mac-plus", in: Bundle.module, compatibleWith: nil)!
+  public static let `appWindowMacX`: UIImage = UIImage(named: "app-window-mac-x", in: Bundle.module, compatibleWith: nil)!
   public static let `appWindowMac`: UIImage = UIImage(named: "app-window-mac", in: Bundle.module, compatibleWith: nil)!
   public static let `appWindowMinus`: UIImage = UIImage(named: "app-window-minus", in: Bundle.module, compatibleWith: nil)!
   public static let `appWindowPlus`: UIImage = UIImage(named: "app-window-plus", in: Bundle.module, compatibleWith: nil)!
+  public static let `appWindowX`: UIImage = UIImage(named: "app-window-x", in: Bundle.module, compatibleWith: nil)!
   public static let `appWindow`: UIImage = UIImage(named: "app-window", in: Bundle.module, compatibleWith: nil)!
   public static let `apple`: UIImage = UIImage(named: "apple", in: Bundle.module, compatibleWith: nil)!
   public static let `archiveArrowDown`: UIImage = UIImage(named: "archive-arrow-down", in: Bundle.module, compatibleWith: nil)!
@@ -200,7 +201,6 @@ extension Lucide {
   public static let `betweenVerticalEnd`: UIImage = UIImage(named: "between-vertical-end", in: Bundle.module, compatibleWith: nil)!
   public static let `betweenVerticalStart`: UIImage = UIImage(named: "between-vertical-start", in: Bundle.module, compatibleWith: nil)!
   public static let `bicepsFlexed`: UIImage = UIImage(named: "biceps-flexed", in: Bundle.module, compatibleWith: nil)!
-  public static let `bike`: UIImage = UIImage(named: "bike", in: Bundle.module, compatibleWith: nil)!
   public static let `binary`: UIImage = UIImage(named: "binary", in: Bundle.module, compatibleWith: nil)!
   public static let `binoculars`: UIImage = UIImage(named: "binoculars", in: Bundle.module, compatibleWith: nil)!
   public static let `biohazard`: UIImage = UIImage(named: "biohazard", in: Bundle.module, compatibleWith: nil)!
@@ -498,6 +498,7 @@ extension Lucide {
   public static let `circleLetterX`: UIImage = UIImage(named: "circle-letter-x", in: Bundle.module, compatibleWith: nil)!
   public static let `circleLetterY`: UIImage = UIImage(named: "circle-letter-y", in: Bundle.module, compatibleWith: nil)!
   public static let `circleLetterZ`: UIImage = UIImage(named: "circle-letter-z", in: Bundle.module, compatibleWith: nil)!
+  public static let `circleList`: UIImage = UIImage(named: "circle-list", in: Bundle.module, compatibleWith: nil)!
   public static let `circleMinus`: UIImage = UIImage(named: "circle-minus", in: Bundle.module, compatibleWith: nil)!
   public static let `circleOff`: UIImage = UIImage(named: "circle-off", in: Bundle.module, compatibleWith: nil)!
   public static let `circlePause`: UIImage = UIImage(named: "circle-pause", in: Bundle.module, compatibleWith: nil)!
@@ -677,6 +678,7 @@ extension Lucide {
   public static let `disc3`: UIImage = UIImage(named: "disc-3", in: Bundle.module, compatibleWith: nil)!
   public static let `discAlbum`: UIImage = UIImage(named: "disc-album", in: Bundle.module, compatibleWith: nil)!
   public static let `disc`: UIImage = UIImage(named: "disc", in: Bundle.module, compatibleWith: nil)!
+  public static let `displayPort`: UIImage = UIImage(named: "display-port", in: Bundle.module, compatibleWith: nil)!
   public static let `divide`: UIImage = UIImage(named: "divide", in: Bundle.module, compatibleWith: nil)!
   public static let `dnaOff`: UIImage = UIImage(named: "dna-off", in: Bundle.module, compatibleWith: nil)!
   public static let `dna`: UIImage = UIImage(named: "dna", in: Bundle.module, compatibleWith: nil)!
@@ -1135,8 +1137,12 @@ extension Lucide {
   public static let `lineHeight`: UIImage = UIImage(named: "line-height", in: Bundle.module, compatibleWith: nil)!
   public static let `lineSquiggle`: UIImage = UIImage(named: "line-squiggle", in: Bundle.module, compatibleWith: nil)!
   public static let `lineStyle`: UIImage = UIImage(named: "line-style", in: Bundle.module, compatibleWith: nil)!
-  public static let `link2Off`: UIImage = UIImage(named: "link-2-off", in: Bundle.module, compatibleWith: nil)!
-  public static let `link2`: UIImage = UIImage(named: "link-2", in: Bundle.module, compatibleWith: nil)!
+  public static let `linkBroken`: UIImage = UIImage(named: "link-broken", in: Bundle.module, compatibleWith: nil)!
+  public static let `linkHorizontalBroken`: UIImage = UIImage(named: "link-horizontal-broken", in: Bundle.module, compatibleWith: nil)!
+  public static let `linkHorizontalOff`: UIImage = UIImage(named: "link-horizontal-off", in: Bundle.module, compatibleWith: nil)!
+  public static let `linkHorizontal`: UIImage = UIImage(named: "link-horizontal", in: Bundle.module, compatibleWith: nil)!
+  public static let `linkInterlocked`: UIImage = UIImage(named: "link-interlocked", in: Bundle.module, compatibleWith: nil)!
+  public static let `linkOff`: UIImage = UIImage(named: "link-off", in: Bundle.module, compatibleWith: nil)!
   public static let `link`: UIImage = UIImage(named: "link", in: Bundle.module, compatibleWith: nil)!
   public static let `listCheck`: UIImage = UIImage(named: "list-check", in: Bundle.module, compatibleWith: nil)!
   public static let `listChecks`: UIImage = UIImage(named: "list-checks", in: Bundle.module, compatibleWith: nil)!
@@ -1424,7 +1430,20 @@ extension Lucide {
   public static let `pentagon`: UIImage = UIImage(named: "pentagon", in: Bundle.module, compatibleWith: nil)!
   public static let `percent`: UIImage = UIImage(named: "percent", in: Bundle.module, compatibleWith: nil)!
   public static let `perfumeBottle`: UIImage = UIImage(named: "perfume-bottle", in: Bundle.module, compatibleWith: nil)!
-  public static let `personStanding`: UIImage = UIImage(named: "person-standing", in: Bundle.module, compatibleWith: nil)!
+  public static let `personArmsSpread`: UIImage = UIImage(named: "person-arms-spread", in: Bundle.module, compatibleWith: nil)!
+  public static let `personCycling`: UIImage = UIImage(named: "person-cycling", in: Bundle.module, compatibleWith: nil)!
+  public static let `personEllipse`: UIImage = UIImage(named: "person-ellipse", in: Bundle.module, compatibleWith: nil)!
+  public static let `personHeight`: UIImage = UIImage(named: "person-height", in: Bundle.module, compatibleWith: nil)!
+  public static let `personRunning`: UIImage = UIImage(named: "person-running", in: Bundle.module, compatibleWith: nil)!
+  public static let `personSitting`: UIImage = UIImage(named: "person-sitting", in: Bundle.module, compatibleWith: nil)!
+  public static let `personSwimming`: UIImage = UIImage(named: "person-swimming", in: Bundle.module, compatibleWith: nil)!
+  public static let `personWalkingCane`: UIImage = UIImage(named: "person-walking-cane", in: Bundle.module, compatibleWith: nil)!
+  public static let `personWalkingStick`: UIImage = UIImage(named: "person-walking-stick", in: Bundle.module, compatibleWith: nil)!
+  public static let `personWalking`: UIImage = UIImage(named: "person-walking", in: Bundle.module, compatibleWith: nil)!
+  public static let `personWheelchairMobility`: UIImage = UIImage(named: "person-wheelchair-mobility", in: Bundle.module, compatibleWith: nil)!
+  public static let `personWheelchair`: UIImage = UIImage(named: "person-wheelchair", in: Bundle.module, compatibleWith: nil)!
+  public static let `person`: UIImage = UIImage(named: "person", in: Bundle.module, compatibleWith: nil)!
+  public static let `personsHoldingHands`: UIImage = UIImage(named: "persons-holding-hands", in: Bundle.module, compatibleWith: nil)!
   public static let `phi`: UIImage = UIImage(named: "phi", in: Bundle.module, compatibleWith: nil)!
   public static let `philippinePeso`: UIImage = UIImage(named: "philippine-peso", in: Bundle.module, compatibleWith: nil)!
   public static let `phoneCall`: UIImage = UIImage(named: "phone-call", in: Bundle.module, compatibleWith: nil)!
@@ -1799,6 +1818,7 @@ extension Lucide {
   public static let `squareLetterY`: UIImage = UIImage(named: "square-letter-y", in: Bundle.module, compatibleWith: nil)!
   public static let `squareLetterZ`: UIImage = UIImage(named: "square-letter-z", in: Bundle.module, compatibleWith: nil)!
   public static let `squareLibrary`: UIImage = UIImage(named: "square-library", in: Bundle.module, compatibleWith: nil)!
+  public static let `squareList`: UIImage = UIImage(named: "square-list", in: Bundle.module, compatibleWith: nil)!
   public static let `squareMenu`: UIImage = UIImage(named: "square-menu", in: Bundle.module, compatibleWith: nil)!
   public static let `squareMinus`: UIImage = UIImage(named: "square-minus", in: Bundle.module, compatibleWith: nil)!
   public static let `squareMousePointer`: UIImage = UIImage(named: "square-mouse-pointer", in: Bundle.module, compatibleWith: nil)!
@@ -2026,8 +2046,6 @@ extension Lucide {
   public static let `undo`: UIImage = UIImage(named: "undo", in: Bundle.module, compatibleWith: nil)!
   public static let `ungroup`: UIImage = UIImage(named: "ungroup", in: Bundle.module, compatibleWith: nil)!
   public static let `university`: UIImage = UIImage(named: "university", in: Bundle.module, compatibleWith: nil)!
-  public static let `unlink2`: UIImage = UIImage(named: "unlink-2", in: Bundle.module, compatibleWith: nil)!
-  public static let `unlink`: UIImage = UIImage(named: "unlink", in: Bundle.module, compatibleWith: nil)!
   public static let `unplug`: UIImage = UIImage(named: "unplug", in: Bundle.module, compatibleWith: nil)!
   public static let `upload`: UIImage = UIImage(named: "upload", in: Bundle.module, compatibleWith: nil)!
   public static let `usbCPort`: UIImage = UIImage(named: "usb-c-port", in: Bundle.module, compatibleWith: nil)!

@@ -8,7 +8,6 @@ extension Lucide {
   public static let `aArrowDown`: NSImage = Bundle.module.image(forResource: "a-arrow-down")!
   public static let `aArrowUp`: NSImage = Bundle.module.image(forResource: "a-arrow-up")!
   public static let `aLargeSmall`: NSImage = Bundle.module.image(forResource: "a-large-small")!
-  public static let `accessibility`: NSImage = Bundle.module.image(forResource: "accessibility")!
   public static let `activity`: NSImage = Bundle.module.image(forResource: "activity")!
   public static let `ad`: NSImage = Bundle.module.image(forResource: "ad")!
   public static let `airVent`: NSImage = Bundle.module.image(forResource: "air-vent")!
@@ -52,9 +51,11 @@ extension Lucide {
   public static let `aperture`: NSImage = Bundle.module.image(forResource: "aperture")!
   public static let `appWindowMacMinus`: NSImage = Bundle.module.image(forResource: "app-window-mac-minus")!
   public static let `appWindowMacPlus`: NSImage = Bundle.module.image(forResource: "app-window-mac-plus")!
+  public static let `appWindowMacX`: NSImage = Bundle.module.image(forResource: "app-window-mac-x")!
   public static let `appWindowMac`: NSImage = Bundle.module.image(forResource: "app-window-mac")!
   public static let `appWindowMinus`: NSImage = Bundle.module.image(forResource: "app-window-minus")!
   public static let `appWindowPlus`: NSImage = Bundle.module.image(forResource: "app-window-plus")!
+  public static let `appWindowX`: NSImage = Bundle.module.image(forResource: "app-window-x")!
   public static let `appWindow`: NSImage = Bundle.module.image(forResource: "app-window")!
   public static let `apple`: NSImage = Bundle.module.image(forResource: "apple")!
   public static let `archiveArrowDown`: NSImage = Bundle.module.image(forResource: "archive-arrow-down")!
@@ -200,7 +201,6 @@ extension Lucide {
   public static let `betweenVerticalEnd`: NSImage = Bundle.module.image(forResource: "between-vertical-end")!
   public static let `betweenVerticalStart`: NSImage = Bundle.module.image(forResource: "between-vertical-start")!
   public static let `bicepsFlexed`: NSImage = Bundle.module.image(forResource: "biceps-flexed")!
-  public static let `bike`: NSImage = Bundle.module.image(forResource: "bike")!
   public static let `binary`: NSImage = Bundle.module.image(forResource: "binary")!
   public static let `binoculars`: NSImage = Bundle.module.image(forResource: "binoculars")!
   public static let `biohazard`: NSImage = Bundle.module.image(forResource: "biohazard")!
@@ -498,6 +498,7 @@ extension Lucide {
   public static let `circleLetterX`: NSImage = Bundle.module.image(forResource: "circle-letter-x")!
   public static let `circleLetterY`: NSImage = Bundle.module.image(forResource: "circle-letter-y")!
   public static let `circleLetterZ`: NSImage = Bundle.module.image(forResource: "circle-letter-z")!
+  public static let `circleList`: NSImage = Bundle.module.image(forResource: "circle-list")!
   public static let `circleMinus`: NSImage = Bundle.module.image(forResource: "circle-minus")!
   public static let `circleOff`: NSImage = Bundle.module.image(forResource: "circle-off")!
   public static let `circlePause`: NSImage = Bundle.module.image(forResource: "circle-pause")!
@@ -677,6 +678,7 @@ extension Lucide {
   public static let `disc3`: NSImage = Bundle.module.image(forResource: "disc-3")!
   public static let `discAlbum`: NSImage = Bundle.module.image(forResource: "disc-album")!
   public static let `disc`: NSImage = Bundle.module.image(forResource: "disc")!
+  public static let `displayPort`: NSImage = Bundle.module.image(forResource: "display-port")!
   public static let `divide`: NSImage = Bundle.module.image(forResource: "divide")!
   public static let `dnaOff`: NSImage = Bundle.module.image(forResource: "dna-off")!
   public static let `dna`: NSImage = Bundle.module.image(forResource: "dna")!
@@ -1135,8 +1137,12 @@ extension Lucide {
   public static let `lineHeight`: NSImage = Bundle.module.image(forResource: "line-height")!
   public static let `lineSquiggle`: NSImage = Bundle.module.image(forResource: "line-squiggle")!
   public static let `lineStyle`: NSImage = Bundle.module.image(forResource: "line-style")!
-  public static let `link2Off`: NSImage = Bundle.module.image(forResource: "link-2-off")!
-  public static let `link2`: NSImage = Bundle.module.image(forResource: "link-2")!
+  public static let `linkBroken`: NSImage = Bundle.module.image(forResource: "link-broken")!
+  public static let `linkHorizontalBroken`: NSImage = Bundle.module.image(forResource: "link-horizontal-broken")!
+  public static let `linkHorizontalOff`: NSImage = Bundle.module.image(forResource: "link-horizontal-off")!
+  public static let `linkHorizontal`: NSImage = Bundle.module.image(forResource: "link-horizontal")!
+  public static let `linkInterlocked`: NSImage = Bundle.module.image(forResource: "link-interlocked")!
+  public static let `linkOff`: NSImage = Bundle.module.image(forResource: "link-off")!
   public static let `link`: NSImage = Bundle.module.image(forResource: "link")!
   public static let `listCheck`: NSImage = Bundle.module.image(forResource: "list-check")!
   public static let `listChecks`: NSImage = Bundle.module.image(forResource: "list-checks")!
@@ -1424,7 +1430,20 @@ extension Lucide {
   public static let `pentagon`: NSImage = Bundle.module.image(forResource: "pentagon")!
   public static let `percent`: NSImage = Bundle.module.image(forResource: "percent")!
   public static let `perfumeBottle`: NSImage = Bundle.module.image(forResource: "perfume-bottle")!
-  public static let `personStanding`: NSImage = Bundle.module.image(forResource: "person-standing")!
+  public static let `personArmsSpread`: NSImage = Bundle.module.image(forResource: "person-arms-spread")!
+  public static let `personCycling`: NSImage = Bundle.module.image(forResource: "person-cycling")!
+  public static let `personEllipse`: NSImage = Bundle.module.image(forResource: "person-ellipse")!
+  public static let `personHeight`: NSImage = Bundle.module.image(forResource: "person-height")!
+  public static let `personRunning`: NSImage = Bundle.module.image(forResource: "person-running")!
+  public static let `personSitting`: NSImage = Bundle.module.image(forResource: "person-sitting")!
+  public static let `personSwimming`: NSImage = Bundle.module.image(forResource: "person-swimming")!
+  public static let `personWalkingCane`: NSImage = Bundle.module.image(forResource: "person-walking-cane")!
+  public static let `personWalkingStick`: NSImage = Bundle.module.image(forResource: "person-walking-stick")!
+  public static let `personWalking`: NSImage = Bundle.module.image(forResource: "person-walking")!
+  public static let `personWheelchairMobility`: NSImage = Bundle.module.image(forResource: "person-wheelchair-mobility")!
+  public static let `personWheelchair`: NSImage = Bundle.module.image(forResource: "person-wheelchair")!
+  public static let `person`: NSImage = Bundle.module.image(forResource: "person")!
+  public static let `personsHoldingHands`: NSImage = Bundle.module.image(forResource: "persons-holding-hands")!
   public static let `phi`: NSImage = Bundle.module.image(forResource: "phi")!
   public static let `philippinePeso`: NSImage = Bundle.module.image(forResource: "philippine-peso")!
   public static let `phoneCall`: NSImage = Bundle.module.image(forResource: "phone-call")!
@@ -1799,6 +1818,7 @@ extension Lucide {
   public static let `squareLetterY`: NSImage = Bundle.module.image(forResource: "square-letter-y")!
   public static let `squareLetterZ`: NSImage = Bundle.module.image(forResource: "square-letter-z")!
   public static let `squareLibrary`: NSImage = Bundle.module.image(forResource: "square-library")!
+  public static let `squareList`: NSImage = Bundle.module.image(forResource: "square-list")!
   public static let `squareMenu`: NSImage = Bundle.module.image(forResource: "square-menu")!
   public static let `squareMinus`: NSImage = Bundle.module.image(forResource: "square-minus")!
   public static let `squareMousePointer`: NSImage = Bundle.module.image(forResource: "square-mouse-pointer")!
@@ -2026,8 +2046,6 @@ extension Lucide {
   public static let `undo`: NSImage = Bundle.module.image(forResource: "undo")!
   public static let `ungroup`: NSImage = Bundle.module.image(forResource: "ungroup")!
   public static let `university`: NSImage = Bundle.module.image(forResource: "university")!
-  public static let `unlink2`: NSImage = Bundle.module.image(forResource: "unlink-2")!
-  public static let `unlink`: NSImage = Bundle.module.image(forResource: "unlink")!
   public static let `unplug`: NSImage = Bundle.module.image(forResource: "unplug")!
   public static let `upload`: NSImage = Bundle.module.image(forResource: "upload")!
   public static let `usbCPort`: NSImage = Bundle.module.image(forResource: "usb-c-port")!
