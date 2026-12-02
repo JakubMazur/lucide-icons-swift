@@ -1625,6 +1625,7 @@ extension Lucide {
   public static let `searchCode`: NSImage = Bundle.module.image(forResource: "search-code")!
   public static let `searchExclamationPoint`: NSImage = Bundle.module.image(forResource: "search-exclamation-point")!
   public static let `searchSlash`: NSImage = Bundle.module.image(forResource: "search-slash")!
+  public static let `searchSparkles`: NSImage = Bundle.module.image(forResource: "search-sparkles")!
   public static let `searchX`: NSImage = Bundle.module.image(forResource: "search-x")!
   public static let `search`: NSImage = Bundle.module.image(forResource: "search")!
   public static let `section`: NSImage = Bundle.module.image(forResource: "section")!
