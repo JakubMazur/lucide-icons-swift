@@ -293,6 +293,8 @@ extension Lucide {
   public static let `bubbles`: NSImage = Bundle.module.image(forResource: "bubbles")!
   public static let `bugOff`: NSImage = Bundle.module.image(forResource: "bug-off")!
   public static let `bugPlay`: NSImage = Bundle.module.image(forResource: "bug-play")!
+  public static let `bugStop`: NSImage = Bundle.module.image(forResource: "bug-stop")!
+  public static let `bugX`: NSImage = Bundle.module.image(forResource: "bug-x")!
   public static let `bug`: NSImage = Bundle.module.image(forResource: "bug")!
   public static let `buildingComplexPlus`: NSImage = Bundle.module.image(forResource: "building-complex-plus")!
   public static let `buildingComplex`: NSImage = Bundle.module.image(forResource: "building-complex")!
@@ -945,6 +947,9 @@ extension Lucide {
   public static let `grid3x2`: NSImage = Bundle.module.image(forResource: "grid-3x2")!
   public static let `grid3x3Off`: NSImage = Bundle.module.image(forResource: "grid-3x3-off")!
   public static let `grid3x3`: NSImage = Bundle.module.image(forResource: "grid-3x3")!
+  public static let `gridLinesHorizontal`: NSImage = Bundle.module.image(forResource: "grid-lines-horizontal")!
+  public static let `gridLinesVertical`: NSImage = Bundle.module.image(forResource: "grid-lines-vertical")!
+  public static let `gridLines`: NSImage = Bundle.module.image(forResource: "grid-lines")!
   public static let `gripHorizontal`: NSImage = Bundle.module.image(forResource: "grip-horizontal")!
   public static let `gripVertical`: NSImage = Bundle.module.image(forResource: "grip-vertical")!
   public static let `grip`: NSImage = Bundle.module.image(forResource: "grip")!
@@ -967,6 +972,7 @@ extension Lucide {
   public static let `hand`: NSImage = Bundle.module.image(forResource: "hand")!
   public static let `handbag`: NSImage = Bundle.module.image(forResource: "handbag")!
   public static let `handleBottomRight`: NSImage = Bundle.module.image(forResource: "handle-bottom-right")!
+  public static let `handsFolded`: NSImage = Bundle.module.image(forResource: "hands-folded")!
   public static let `handshake`: NSImage = Bundle.module.image(forResource: "handshake")!
   public static let `hardDriveDownload`: NSImage = Bundle.module.image(forResource: "hard-drive-download")!
   public static let `hardDriveUpload`: NSImage = Bundle.module.image(forResource: "hard-drive-upload")!
@@ -1013,6 +1019,7 @@ extension Lucide {
   public static let `houseCog`: NSImage = Bundle.module.image(forResource: "house-cog")!
   public static let `houseHeart`: NSImage = Bundle.module.image(forResource: "house-heart")!
   public static let `housePlug`: NSImage = Bundle.module.image(forResource: "house-plug")!
+  public static let `housePlusCenter`: NSImage = Bundle.module.image(forResource: "house-plus-center")!
   public static let `housePlus`: NSImage = Bundle.module.image(forResource: "house-plus")!
   public static let `houseWifi`: NSImage = Bundle.module.image(forResource: "house-wifi")!
   public static let `house`: NSImage = Bundle.module.image(forResource: "house")!
@@ -1339,9 +1346,9 @@ extension Lucide {
   public static let `moveUp`: NSImage = Bundle.module.image(forResource: "move-up")!
   public static let `moveVertical`: NSImage = Bundle.module.image(forResource: "move-vertical")!
   public static let `move`: NSImage = Bundle.module.image(forResource: "move")!
-  public static let `navigation2Off`: NSImage = Bundle.module.image(forResource: "navigation-2-off")!
-  public static let `navigation2`: NSImage = Bundle.module.image(forResource: "navigation-2")!
   public static let `navigationOff`: NSImage = Bundle.module.image(forResource: "navigation-off")!
+  public static let `navigationVerticalOff`: NSImage = Bundle.module.image(forResource: "navigation-vertical-off")!
+  public static let `navigationVertical`: NSImage = Bundle.module.image(forResource: "navigation-vertical")!
   public static let `navigation`: NSImage = Bundle.module.image(forResource: "navigation")!
   public static let `nepaliRupee`: NSImage = Bundle.module.image(forResource: "nepali-rupee")!
   public static let `network`: NSImage = Bundle.module.image(forResource: "network")!
@@ -1532,6 +1539,7 @@ extension Lucide {
   public static let `rectangleHorizontalPlay`: NSImage = Bundle.module.image(forResource: "rectangle-horizontal-play")!
   public static let `rectangleHorizontalPlus`: NSImage = Bundle.module.image(forResource: "rectangle-horizontal-plus")!
   public static let `rectangleHorizontal`: NSImage = Bundle.module.image(forResource: "rectangle-horizontal")!
+  public static let `rectangleVerticalArrowDown`: NSImage = Bundle.module.image(forResource: "rectangle-vertical-arrow-down")!
   public static let `rectangleVertical`: NSImage = Bundle.module.image(forResource: "rectangle-vertical")!
   public static let `recycle`: NSImage = Bundle.module.image(forResource: "recycle")!
   public static let `redo2`: NSImage = Bundle.module.image(forResource: "redo-2")!
@@ -1846,8 +1854,6 @@ extension Lucide {
   public static let `squareSigma`: NSImage = Bundle.module.image(forResource: "square-sigma")!
   public static let `squareSlash`: NSImage = Bundle.module.image(forResource: "square-slash")!
   public static let `squareSparkles`: NSImage = Bundle.module.image(forResource: "square-sparkles")!
-  public static let `squareSplitHorizontal`: NSImage = Bundle.module.image(forResource: "square-split-horizontal")!
-  public static let `squareSplitVertical`: NSImage = Bundle.module.image(forResource: "square-split-vertical")!
   public static let `squareSquare`: NSImage = Bundle.module.image(forResource: "square-square")!
   public static let `squareStack`: NSImage = Bundle.module.image(forResource: "square-stack")!
   public static let `squareStar`: NSImage = Bundle.module.image(forResource: "square-star")!
@@ -2073,6 +2079,7 @@ extension Lucide {
   public static let `userRoundSearch`: NSImage = Bundle.module.image(forResource: "user-round-search")!
   public static let `userRoundShield`: NSImage = Bundle.module.image(forResource: "user-round-shield")!
   public static let `userRoundStar`: NSImage = Bundle.module.image(forResource: "user-round-star")!
+  public static let `userRoundStethoscope`: NSImage = Bundle.module.image(forResource: "user-round-stethoscope")!
   public static let `userRoundX`: NSImage = Bundle.module.image(forResource: "user-round-x")!
   public static let `userRound`: NSImage = Bundle.module.image(forResource: "user-round")!
   public static let `userSearch`: NSImage = Bundle.module.image(forResource: "user-search")!
