@@ -326,12 +326,15 @@ extension Lucide {
   public static let `calendarPlus2`: NSImage = Bundle.module.image(forResource: "calendar-plus-2")!
   public static let `calendarPlus`: NSImage = Bundle.module.image(forResource: "calendar-plus")!
   public static let `calendarRange`: NSImage = Bundle.module.image(forResource: "calendar-range")!
+  public static let `calendarRss`: NSImage = Bundle.module.image(forResource: "calendar-rss")!
   public static let `calendarSearch`: NSImage = Bundle.module.image(forResource: "calendar-search")!
   public static let `calendarSync`: NSImage = Bundle.module.image(forResource: "calendar-sync")!
   public static let `calendarX2`: NSImage = Bundle.module.image(forResource: "calendar-x-2")!
   public static let `calendarX`: NSImage = Bundle.module.image(forResource: "calendar-x")!
   public static let `calendar`: NSImage = Bundle.module.image(forResource: "calendar")!
   public static let `calendars`: NSImage = Bundle.module.image(forResource: "calendars")!
+  public static let `camcorderOff`: NSImage = Bundle.module.image(forResource: "camcorder-off")!
+  public static let `camcorder`: NSImage = Bundle.module.image(forResource: "camcorder")!
   public static let `cameraOff`: NSImage = Bundle.module.image(forResource: "camera-off")!
   public static let `camera`: NSImage = Bundle.module.image(forResource: "camera")!
   public static let `canSoda`: NSImage = Bundle.module.image(forResource: "can-soda")!
@@ -1030,6 +1033,7 @@ extension Lucide {
   public static let `idCardLanyard`: NSImage = Bundle.module.image(forResource: "id-card-lanyard")!
   public static let `idCard`: NSImage = Bundle.module.image(forResource: "id-card")!
   public static let `imageDown`: NSImage = Bundle.module.image(forResource: "image-down")!
+  public static let `imageExclamationPoint`: NSImage = Bundle.module.image(forResource: "image-exclamation-point")!
   public static let `imageMinus`: NSImage = Bundle.module.image(forResource: "image-minus")!
   public static let `imageOff`: NSImage = Bundle.module.image(forResource: "image-off")!
   public static let `imagePlay`: NSImage = Bundle.module.image(forResource: "image-play")!

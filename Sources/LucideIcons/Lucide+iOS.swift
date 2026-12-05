@@ -326,12 +326,15 @@ extension Lucide {
   public static let `calendarPlus2`: UIImage = UIImage(named: "calendar-plus-2", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarPlus`: UIImage = UIImage(named: "calendar-plus", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarRange`: UIImage = UIImage(named: "calendar-range", in: Bundle.module, compatibleWith: nil)!
+  public static let `calendarRss`: UIImage = UIImage(named: "calendar-rss", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarSearch`: UIImage = UIImage(named: "calendar-search", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarSync`: UIImage = UIImage(named: "calendar-sync", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarX2`: UIImage = UIImage(named: "calendar-x-2", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarX`: UIImage = UIImage(named: "calendar-x", in: Bundle.module, compatibleWith: nil)!
   public static let `calendar`: UIImage = UIImage(named: "calendar", in: Bundle.module, compatibleWith: nil)!
   public static let `calendars`: UIImage = UIImage(named: "calendars", in: Bundle.module, compatibleWith: nil)!
+  public static let `camcorderOff`: UIImage = UIImage(named: "camcorder-off", in: Bundle.module, compatibleWith: nil)!
+  public static let `camcorder`: UIImage = UIImage(named: "camcorder", in: Bundle.module, compatibleWith: nil)!
   public static let `cameraOff`: UIImage = UIImage(named: "camera-off", in: Bundle.module, compatibleWith: nil)!
   public static let `camera`: UIImage = UIImage(named: "camera", in: Bundle.module, compatibleWith: nil)!
   public static let `canSoda`: UIImage = UIImage(named: "can-soda", in: Bundle.module, compatibleWith: nil)!
@@ -1030,6 +1033,7 @@ extension Lucide {
   public static let `idCardLanyard`: UIImage = UIImage(named: "id-card-lanyard", in: Bundle.module, compatibleWith: nil)!
   public static let `idCard`: UIImage = UIImage(named: "id-card", in: Bundle.module, compatibleWith: nil)!
   public static let `imageDown`: UIImage = UIImage(named: "image-down", in: Bundle.module, compatibleWith: nil)!
+  public static let `imageExclamationPoint`: UIImage = UIImage(named: "image-exclamation-point", in: Bundle.module, compatibleWith: nil)!
   public static let `imageMinus`: UIImage = UIImage(named: "image-minus", in: Bundle.module, compatibleWith: nil)!
   public static let `imageOff`: UIImage = UIImage(named: "image-off", in: Bundle.module, compatibleWith: nil)!
   public static let `imagePlay`: UIImage = UIImage(named: "image-play", in: Bundle.module, compatibleWith: nil)!
