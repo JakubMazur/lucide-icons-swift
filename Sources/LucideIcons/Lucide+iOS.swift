@@ -201,6 +201,7 @@ extension Lucide {
   public static let `betweenVerticalEnd`: UIImage = UIImage(named: "between-vertical-end", in: Bundle.module, compatibleWith: nil)!
   public static let `betweenVerticalStart`: UIImage = UIImage(named: "between-vertical-start", in: Bundle.module, compatibleWith: nil)!
   public static let `bicepsFlexed`: UIImage = UIImage(named: "biceps-flexed", in: Bundle.module, compatibleWith: nil)!
+  public static let `bigWave`: UIImage = UIImage(named: "big-wave", in: Bundle.module, compatibleWith: nil)!
   public static let `binary`: UIImage = UIImage(named: "binary", in: Bundle.module, compatibleWith: nil)!
   public static let `binoculars`: UIImage = UIImage(named: "binoculars", in: Bundle.module, compatibleWith: nil)!
   public static let `biohazard`: UIImage = UIImage(named: "biohazard", in: Bundle.module, compatibleWith: nil)!
@@ -1020,6 +1021,7 @@ extension Lucide {
   public static let `houseArrowLeft`: UIImage = UIImage(named: "house-arrow-left", in: Bundle.module, compatibleWith: nil)!
   public static let `houseArrowRight`: UIImage = UIImage(named: "house-arrow-right", in: Bundle.module, compatibleWith: nil)!
   public static let `houseCog`: UIImage = UIImage(named: "house-cog", in: Bundle.module, compatibleWith: nil)!
+  public static let `houseCrackGround`: UIImage = UIImage(named: "house-crack-ground", in: Bundle.module, compatibleWith: nil)!
   public static let `houseHeart`: UIImage = UIImage(named: "house-heart", in: Bundle.module, compatibleWith: nil)!
   public static let `housePlug`: UIImage = UIImage(named: "house-plug", in: Bundle.module, compatibleWith: nil)!
   public static let `housePlusCenter`: UIImage = UIImage(named: "house-plus-center", in: Bundle.module, compatibleWith: nil)!
@@ -2116,6 +2118,7 @@ extension Lucide {
   public static let `virusOff`: UIImage = UIImage(named: "virus-off", in: Bundle.module, compatibleWith: nil)!
   public static let `virus`: UIImage = UIImage(named: "virus", in: Bundle.module, compatibleWith: nil)!
   public static let `voicemail`: UIImage = UIImage(named: "voicemail", in: Bundle.module, compatibleWith: nil)!
+  public static let `volcano`: UIImage = UIImage(named: "volcano", in: Bundle.module, compatibleWith: nil)!
   public static let `volleyball`: UIImage = UIImage(named: "volleyball", in: Bundle.module, compatibleWith: nil)!
   public static let `volume1`: UIImage = UIImage(named: "volume-1", in: Bundle.module, compatibleWith: nil)!
   public static let `volume2`: UIImage = UIImage(named: "volume-2", in: Bundle.module, compatibleWith: nil)!

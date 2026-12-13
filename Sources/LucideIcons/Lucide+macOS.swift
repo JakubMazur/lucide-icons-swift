@@ -201,6 +201,7 @@ extension Lucide {
   public static let `betweenVerticalEnd`: NSImage = Bundle.module.image(forResource: "between-vertical-end")!
   public static let `betweenVerticalStart`: NSImage = Bundle.module.image(forResource: "between-vertical-start")!
   public static let `bicepsFlexed`: NSImage = Bundle.module.image(forResource: "biceps-flexed")!
+  public static let `bigWave`: NSImage = Bundle.module.image(forResource: "big-wave")!
   public static let `binary`: NSImage = Bundle.module.image(forResource: "binary")!
   public static let `binoculars`: NSImage = Bundle.module.image(forResource: "binoculars")!
   public static let `biohazard`: NSImage = Bundle.module.image(forResource: "biohazard")!
@@ -1020,6 +1021,7 @@ extension Lucide {
   public static let `houseArrowLeft`: NSImage = Bundle.module.image(forResource: "house-arrow-left")!
   public static let `houseArrowRight`: NSImage = Bundle.module.image(forResource: "house-arrow-right")!
   public static let `houseCog`: NSImage = Bundle.module.image(forResource: "house-cog")!
+  public static let `houseCrackGround`: NSImage = Bundle.module.image(forResource: "house-crack-ground")!
   public static let `houseHeart`: NSImage = Bundle.module.image(forResource: "house-heart")!
   public static let `housePlug`: NSImage = Bundle.module.image(forResource: "house-plug")!
   public static let `housePlusCenter`: NSImage = Bundle.module.image(forResource: "house-plus-center")!
@@ -2116,6 +2118,7 @@ extension Lucide {
   public static let `virusOff`: NSImage = Bundle.module.image(forResource: "virus-off")!
   public static let `virus`: NSImage = Bundle.module.image(forResource: "virus")!
   public static let `voicemail`: NSImage = Bundle.module.image(forResource: "voicemail")!
+  public static let `volcano`: NSImage = Bundle.module.image(forResource: "volcano")!
   public static let `volleyball`: NSImage = Bundle.module.image(forResource: "volleyball")!
   public static let `volume1`: NSImage = Bundle.module.image(forResource: "volume-1")!
   public static let `volume2`: NSImage = Bundle.module.image(forResource: "volume-2")!
