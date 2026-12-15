@@ -465,6 +465,7 @@ extension Lucide {
   public static let `circleDashedCheck`: NSImage = Bundle.module.image(forResource: "circle-dashed-check")!
   public static let `circleDashed`: NSImage = Bundle.module.image(forResource: "circle-dashed")!
   public static let `circleDivide`: NSImage = Bundle.module.image(forResource: "circle-divide")!
+  public static let `circleDollarSignOff`: NSImage = Bundle.module.image(forResource: "circle-dollar-sign-off")!
   public static let `circleDollarSign`: NSImage = Bundle.module.image(forResource: "circle-dollar-sign")!
   public static let `circleDotDashed`: NSImage = Bundle.module.image(forResource: "circle-dot-dashed")!
   public static let `circleDot`: NSImage = Bundle.module.image(forResource: "circle-dot")!
@@ -518,6 +519,7 @@ extension Lucide {
   public static let `circleQuestionMark`: NSImage = Bundle.module.image(forResource: "circle-question-mark")!
   public static let `circleSlash2`: NSImage = Bundle.module.image(forResource: "circle-slash-2")!
   public static let `circleSlash`: NSImage = Bundle.module.image(forResource: "circle-slash")!
+  public static let `circleSmallOff`: NSImage = Bundle.module.image(forResource: "circle-small-off")!
   public static let `circleSmall`: NSImage = Bundle.module.image(forResource: "circle-small")!
   public static let `circleSpeedLines`: NSImage = Bundle.module.image(forResource: "circle-speed-lines")!
   public static let `circleStar`: NSImage = Bundle.module.image(forResource: "circle-star")!
@@ -526,6 +528,7 @@ extension Lucide {
   public static let `circleUser`: NSImage = Bundle.module.image(forResource: "circle-user")!
   public static let `circleX`: NSImage = Bundle.module.image(forResource: "circle-x")!
   public static let `circle`: NSImage = Bundle.module.image(forResource: "circle")!
+  public static let `circlesSmall`: NSImage = Bundle.module.image(forResource: "circles-small")!
   public static let `circuitBoard`: NSImage = Bundle.module.image(forResource: "circuit-board")!
   public static let `citrus`: NSImage = Bundle.module.image(forResource: "citrus")!
   public static let `clapperboard`: NSImage = Bundle.module.image(forResource: "clapperboard")!
@@ -564,6 +567,7 @@ extension Lucide {
   public static let `clockExclamationPoint`: NSImage = Bundle.module.image(forResource: "clock-exclamation-point")!
   public static let `clockFading`: NSImage = Bundle.module.image(forResource: "clock-fading")!
   public static let `clockPlus`: NSImage = Bundle.module.image(forResource: "clock-plus")!
+  public static let `clockX`: NSImage = Bundle.module.image(forResource: "clock-x")!
   public static let `clock`: NSImage = Bundle.module.image(forResource: "clock")!
   public static let `closedCaption`: NSImage = Bundle.module.image(forResource: "closed-caption")!
   public static let `cloudBackup`: NSImage = Bundle.module.image(forResource: "cloud-backup")!
@@ -711,6 +715,7 @@ extension Lucide {
   public static let `droplets`: NSImage = Bundle.module.image(forResource: "droplets")!
   public static let `drum`: NSImage = Bundle.module.image(forResource: "drum")!
   public static let `drumstick`: NSImage = Bundle.module.image(forResource: "drumstick")!
+  public static let `duck`: NSImage = Bundle.module.image(forResource: "duck")!
   public static let `dumbbell`: NSImage = Bundle.module.image(forResource: "dumbbell")!
   public static let `earOff`: NSImage = Bundle.module.image(forResource: "ear-off")!
   public static let `ear`: NSImage = Bundle.module.image(forResource: "ear")!
@@ -842,6 +847,7 @@ extension Lucide {
   public static let `focus`: NSImage = Bundle.module.image(forResource: "focus")!
   public static let `folderArchive`: NSImage = Bundle.module.image(forResource: "folder-archive")!
   public static let `folderBookmark`: NSImage = Bundle.module.image(forResource: "folder-bookmark")!
+  public static let `folderBox`: NSImage = Bundle.module.image(forResource: "folder-box")!
   public static let `folderCheck`: NSImage = Bundle.module.image(forResource: "folder-check")!
   public static let `folderClock`: NSImage = Bundle.module.image(forResource: "folder-clock")!
   public static let `folderClosed`: NSImage = Bundle.module.image(forResource: "folder-closed")!
@@ -964,6 +970,7 @@ extension Lucide {
   public static let `halfNote`: NSImage = Bundle.module.image(forResource: "half-note")!
   public static let `ham`: NSImage = Bundle.module.image(forResource: "ham")!
   public static let `hamburger`: NSImage = Bundle.module.image(forResource: "hamburger")!
+  public static let `hammerBallPeen`: NSImage = Bundle.module.image(forResource: "hammer-ball-peen")!
   public static let `hammer`: NSImage = Bundle.module.image(forResource: "hammer")!
   public static let `handCoins`: NSImage = Bundle.module.image(forResource: "hand-coins")!
   public static let `handFist`: NSImage = Bundle.module.image(forResource: "hand-fist")!
@@ -1662,6 +1669,7 @@ extension Lucide {
   public static let `sheet`: NSImage = Bundle.module.image(forResource: "sheet")!
   public static let `shell`: NSImage = Bundle.module.image(forResource: "shell")!
   public static let `shelvingUnit`: NSImage = Bundle.module.image(forResource: "shelving-unit")!
+  public static let `shieldArrowRightEnter`: NSImage = Bundle.module.image(forResource: "shield-arrow-right-enter")!
   public static let `shieldBan`: NSImage = Bundle.module.image(forResource: "shield-ban")!
   public static let `shieldCheck`: NSImage = Bundle.module.image(forResource: "shield-check")!
   public static let `shieldCogCorner`: NSImage = Bundle.module.image(forResource: "shield-cog-corner")!
@@ -1940,6 +1948,7 @@ extension Lucide {
   public static let `tableCellsMerge`: NSImage = Bundle.module.image(forResource: "table-cells-merge")!
   public static let `tableCellsSplit`: NSImage = Bundle.module.image(forResource: "table-cells-split")!
   public static let `tableColumnsSplit`: NSImage = Bundle.module.image(forResource: "table-columns-split")!
+  public static let `tableDictionary`: NSImage = Bundle.module.image(forResource: "table-dictionary")!
   public static let `tableOfContents`: NSImage = Bundle.module.image(forResource: "table-of-contents")!
   public static let `tableProperties`: NSImage = Bundle.module.image(forResource: "table-properties")!
   public static let `tableRowsSplit`: NSImage = Bundle.module.image(forResource: "table-rows-split")!
@@ -2040,6 +2049,7 @@ extension Lucide {
   public static let `triangleRight`: NSImage = Bundle.module.image(forResource: "triangle-right")!
   public static let `triangle`: NSImage = Bundle.module.image(forResource: "triangle")!
   public static let `trophy`: NSImage = Bundle.module.image(forResource: "trophy")!
+  public static let `trowel`: NSImage = Bundle.module.image(forResource: "trowel")!
   public static let `truckElectric`: NSImage = Bundle.module.image(forResource: "truck-electric")!
   public static let `truck`: NSImage = Bundle.module.image(forResource: "truck")!
   public static let `tubeLotion`: NSImage = Bundle.module.image(forResource: "tube-lotion")!
@@ -2072,6 +2082,7 @@ extension Lucide {
   public static let `userMinus`: NSImage = Bundle.module.image(forResource: "user-minus")!
   public static let `userPen`: NSImage = Bundle.module.image(forResource: "user-pen")!
   public static let `userPlus`: NSImage = Bundle.module.image(forResource: "user-plus")!
+  public static let `userQuestionMark`: NSImage = Bundle.module.image(forResource: "user-question-mark")!
   public static let `userRoundArrowLeft`: NSImage = Bundle.module.image(forResource: "user-round-arrow-left")!
   public static let `userRoundCheck`: NSImage = Bundle.module.image(forResource: "user-round-check")!
   public static let `userRoundClock`: NSImage = Bundle.module.image(forResource: "user-round-clock")!
@@ -2082,6 +2093,7 @@ extension Lucide {
   public static let `userRoundMinus`: NSImage = Bundle.module.image(forResource: "user-round-minus")!
   public static let `userRoundPen`: NSImage = Bundle.module.image(forResource: "user-round-pen")!
   public static let `userRoundPlus`: NSImage = Bundle.module.image(forResource: "user-round-plus")!
+  public static let `userRoundQuestionMark`: NSImage = Bundle.module.image(forResource: "user-round-question-mark")!
   public static let `userRoundSearch`: NSImage = Bundle.module.image(forResource: "user-round-search")!
   public static let `userRoundShield`: NSImage = Bundle.module.image(forResource: "user-round-shield")!
   public static let `userRoundStar`: NSImage = Bundle.module.image(forResource: "user-round-star")!
@@ -2132,6 +2144,7 @@ extension Lucide {
   public static let `wallpaper`: NSImage = Bundle.module.image(forResource: "wallpaper")!
   public static let `wandSparkles`: NSImage = Bundle.module.image(forResource: "wand-sparkles")!
   public static let `wand`: NSImage = Bundle.module.image(forResource: "wand")!
+  public static let `wardrobe`: NSImage = Bundle.module.image(forResource: "wardrobe")!
   public static let `warehouseWaves`: NSImage = Bundle.module.image(forResource: "warehouse-waves")!
   public static let `warehouse`: NSImage = Bundle.module.image(forResource: "warehouse")!
   public static let `washingMachine`: NSImage = Bundle.module.image(forResource: "washing-machine")!
