@@ -1111,6 +1111,7 @@ extension Lucide {
   public static let `layoutTemplate`: NSImage = Bundle.module.image(forResource: "layout-template")!
   public static let `leaf`: NSImage = Bundle.module.image(forResource: "leaf")!
   public static let `leafyGreen`: NSImage = Bundle.module.image(forResource: "leafy-green")!
+  public static let `leather`: NSImage = Bundle.module.image(forResource: "leather")!
   public static let `lectern`: NSImage = Bundle.module.image(forResource: "lectern")!
   public static let `lensConcave`: NSImage = Bundle.module.image(forResource: "lens-concave")!
   public static let `lensConvex`: NSImage = Bundle.module.image(forResource: "lens-convex")!
