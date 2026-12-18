@@ -724,6 +724,7 @@ extension Lucide {
   public static let `earthLock`: NSImage = Bundle.module.image(forResource: "earth-lock")!
   public static let `earth`: NSImage = Bundle.module.image(forResource: "earth")!
   public static let `eclipse`: NSImage = Bundle.module.image(forResource: "eclipse")!
+  public static let `eggCrack`: NSImage = Bundle.module.image(forResource: "egg-crack")!
   public static let `eggFried`: NSImage = Bundle.module.image(forResource: "egg-fried")!
   public static let `eggOff`: NSImage = Bundle.module.image(forResource: "egg-off")!
   public static let `egg`: NSImage = Bundle.module.image(forResource: "egg")!

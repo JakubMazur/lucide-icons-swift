@@ -724,6 +724,7 @@ extension Lucide {
   public static let `earthLock`: UIImage = UIImage(named: "earth-lock", in: Bundle.module, compatibleWith: nil)!
   public static let `earth`: UIImage = UIImage(named: "earth", in: Bundle.module, compatibleWith: nil)!
   public static let `eclipse`: UIImage = UIImage(named: "eclipse", in: Bundle.module, compatibleWith: nil)!
+  public static let `eggCrack`: UIImage = UIImage(named: "egg-crack", in: Bundle.module, compatibleWith: nil)!
   public static let `eggFried`: UIImage = UIImage(named: "egg-fried", in: Bundle.module, compatibleWith: nil)!
   public static let `eggOff`: UIImage = UIImage(named: "egg-off", in: Bundle.module, compatibleWith: nil)!
   public static let `egg`: UIImage = UIImage(named: "egg", in: Bundle.module, compatibleWith: nil)!
