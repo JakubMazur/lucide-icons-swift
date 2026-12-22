@@ -1086,6 +1086,8 @@ extension Lucide {
   public static let `landmark`: NSImage = Bundle.module.image(forResource: "landmark")!
   public static let `languages`: NSImage = Bundle.module.image(forResource: "languages")!
   public static let `laptopMinimalCheck`: NSImage = Bundle.module.image(forResource: "laptop-minimal-check")!
+  public static let `laptopMinimalOff`: NSImage = Bundle.module.image(forResource: "laptop-minimal-off")!
+  public static let `laptopMinimalX`: NSImage = Bundle.module.image(forResource: "laptop-minimal-x")!
   public static let `laptopMinimal`: NSImage = Bundle.module.image(forResource: "laptop-minimal")!
   public static let `laptop`: NSImage = Bundle.module.image(forResource: "laptop")!
   public static let `laser`: NSImage = Bundle.module.image(forResource: "laser")!
@@ -1112,6 +1114,7 @@ extension Lucide {
   public static let `layoutTemplate`: NSImage = Bundle.module.image(forResource: "layout-template")!
   public static let `leaf`: NSImage = Bundle.module.image(forResource: "leaf")!
   public static let `leafyGreen`: NSImage = Bundle.module.image(forResource: "leafy-green")!
+  public static let `leatherOff`: NSImage = Bundle.module.image(forResource: "leather-off")!
   public static let `leather`: NSImage = Bundle.module.image(forResource: "leather")!
   public static let `lectern`: NSImage = Bundle.module.image(forResource: "lectern")!
   public static let `lensConcave`: NSImage = Bundle.module.image(forResource: "lens-concave")!
@@ -1432,6 +1435,7 @@ extension Lucide {
   public static let `panelsTopLeft`: NSImage = Bundle.module.image(forResource: "panels-top-left")!
   public static let `paperBag`: NSImage = Bundle.module.image(forResource: "paper-bag")!
   public static let `paperclip`: NSImage = Bundle.module.image(forResource: "paperclip")!
+  public static let `parallelogram`: NSImage = Bundle.module.image(forResource: "parallelogram")!
   public static let `parasol`: NSImage = Bundle.module.image(forResource: "parasol")!
   public static let `parentheses`: NSImage = Bundle.module.image(forResource: "parentheses")!
   public static let `park`: NSImage = Bundle.module.image(forResource: "park")!
@@ -1647,6 +1651,7 @@ extension Lucide {
   public static let `searchCheck`: NSImage = Bundle.module.image(forResource: "search-check")!
   public static let `searchCode`: NSImage = Bundle.module.image(forResource: "search-code")!
   public static let `searchExclamationPoint`: NSImage = Bundle.module.image(forResource: "search-exclamation-point")!
+  public static let `searchPlus`: NSImage = Bundle.module.image(forResource: "search-plus")!
   public static let `searchSlash`: NSImage = Bundle.module.image(forResource: "search-slash")!
   public static let `searchSparkles`: NSImage = Bundle.module.image(forResource: "search-sparkles")!
   public static let `searchX`: NSImage = Bundle.module.image(forResource: "search-x")!

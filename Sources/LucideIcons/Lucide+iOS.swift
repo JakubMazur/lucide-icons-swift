@@ -1086,6 +1086,8 @@ extension Lucide {
   public static let `landmark`: UIImage = UIImage(named: "landmark", in: Bundle.module, compatibleWith: nil)!
   public static let `languages`: UIImage = UIImage(named: "languages", in: Bundle.module, compatibleWith: nil)!
   public static let `laptopMinimalCheck`: UIImage = UIImage(named: "laptop-minimal-check", in: Bundle.module, compatibleWith: nil)!
+  public static let `laptopMinimalOff`: UIImage = UIImage(named: "laptop-minimal-off", in: Bundle.module, compatibleWith: nil)!
+  public static let `laptopMinimalX`: UIImage = UIImage(named: "laptop-minimal-x", in: Bundle.module, compatibleWith: nil)!
   public static let `laptopMinimal`: UIImage = UIImage(named: "laptop-minimal", in: Bundle.module, compatibleWith: nil)!
   public static let `laptop`: UIImage = UIImage(named: "laptop", in: Bundle.module, compatibleWith: nil)!
   public static let `laser`: UIImage = UIImage(named: "laser", in: Bundle.module, compatibleWith: nil)!
@@ -1112,6 +1114,7 @@ extension Lucide {
   public static let `layoutTemplate`: UIImage = UIImage(named: "layout-template", in: Bundle.module, compatibleWith: nil)!
   public static let `leaf`: UIImage = UIImage(named: "leaf", in: Bundle.module, compatibleWith: nil)!
   public static let `leafyGreen`: UIImage = UIImage(named: "leafy-green", in: Bundle.module, compatibleWith: nil)!
+  public static let `leatherOff`: UIImage = UIImage(named: "leather-off", in: Bundle.module, compatibleWith: nil)!
   public static let `leather`: UIImage = UIImage(named: "leather", in: Bundle.module, compatibleWith: nil)!
   public static let `lectern`: UIImage = UIImage(named: "lectern", in: Bundle.module, compatibleWith: nil)!
   public static let `lensConcave`: UIImage = UIImage(named: "lens-concave", in: Bundle.module, compatibleWith: nil)!
@@ -1432,6 +1435,7 @@ extension Lucide {
   public static let `panelsTopLeft`: UIImage = UIImage(named: "panels-top-left", in: Bundle.module, compatibleWith: nil)!
   public static let `paperBag`: UIImage = UIImage(named: "paper-bag", in: Bundle.module, compatibleWith: nil)!
   public static let `paperclip`: UIImage = UIImage(named: "paperclip", in: Bundle.module, compatibleWith: nil)!
+  public static let `parallelogram`: UIImage = UIImage(named: "parallelogram", in: Bundle.module, compatibleWith: nil)!
   public static let `parasol`: UIImage = UIImage(named: "parasol", in: Bundle.module, compatibleWith: nil)!
   public static let `parentheses`: UIImage = UIImage(named: "parentheses", in: Bundle.module, compatibleWith: nil)!
   public static let `park`: UIImage = UIImage(named: "park", in: Bundle.module, compatibleWith: nil)!
@@ -1647,6 +1651,7 @@ extension Lucide {
   public static let `searchCheck`: UIImage = UIImage(named: "search-check", in: Bundle.module, compatibleWith: nil)!
   public static let `searchCode`: UIImage = UIImage(named: "search-code", in: Bundle.module, compatibleWith: nil)!
   public static let `searchExclamationPoint`: UIImage = UIImage(named: "search-exclamation-point", in: Bundle.module, compatibleWith: nil)!
+  public static let `searchPlus`: UIImage = UIImage(named: "search-plus", in: Bundle.module, compatibleWith: nil)!
   public static let `searchSlash`: UIImage = UIImage(named: "search-slash", in: Bundle.module, compatibleWith: nil)!
   public static let `searchSparkles`: UIImage = UIImage(named: "search-sparkles", in: Bundle.module, compatibleWith: nil)!
   public static let `searchX`: UIImage = UIImage(named: "search-x", in: Bundle.module, compatibleWith: nil)!
