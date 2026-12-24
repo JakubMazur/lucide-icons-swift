@@ -141,6 +141,7 @@ extension Lucide {
   public static let `badgeInfo`: UIImage = UIImage(named: "badge-info", in: Bundle.module, compatibleWith: nil)!
   public static let `badgeJapaneseYen`: UIImage = UIImage(named: "badge-japanese-yen", in: Bundle.module, compatibleWith: nil)!
   public static let `badgeMinus`: UIImage = UIImage(named: "badge-minus", in: Bundle.module, compatibleWith: nil)!
+  public static let `badgeOff`: UIImage = UIImage(named: "badge-off", in: Bundle.module, compatibleWith: nil)!
   public static let `badgePercent`: UIImage = UIImage(named: "badge-percent", in: Bundle.module, compatibleWith: nil)!
   public static let `badgePlus`: UIImage = UIImage(named: "badge-plus", in: Bundle.module, compatibleWith: nil)!
   public static let `badgePoundSterling`: UIImage = UIImage(named: "badge-pound-sterling", in: Bundle.module, compatibleWith: nil)!
@@ -318,7 +319,10 @@ extension Lucide {
   public static let `calendarChevronsRight`: UIImage = UIImage(named: "calendar-chevrons-right", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarClock`: UIImage = UIImage(named: "calendar-clock", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarCog`: UIImage = UIImage(named: "calendar-cog", in: Bundle.module, compatibleWith: nil)!
+  public static let `calendarDayFirst`: UIImage = UIImage(named: "calendar-day-first", in: Bundle.module, compatibleWith: nil)!
+  public static let `calendarDayLast`: UIImage = UIImage(named: "calendar-day-last", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarDays`: UIImage = UIImage(named: "calendar-days", in: Bundle.module, compatibleWith: nil)!
+  public static let `calendarDot`: UIImage = UIImage(named: "calendar-dot", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarFold`: UIImage = UIImage(named: "calendar-fold", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarHeart`: UIImage = UIImage(named: "calendar-heart", in: Bundle.module, compatibleWith: nil)!
   public static let `calendarMinus2`: UIImage = UIImage(named: "calendar-minus-2", in: Bundle.module, compatibleWith: nil)!
@@ -350,7 +354,9 @@ extension Lucide {
   public static let `captions`: UIImage = UIImage(named: "captions", in: Bundle.module, compatibleWith: nil)!
   public static let `carBattery`: UIImage = UIImage(named: "car-battery", in: Bundle.module, compatibleWith: nil)!
   public static let `carFront`: UIImage = UIImage(named: "car-front", in: Bundle.module, compatibleWith: nil)!
+  public static let `carPlug`: UIImage = UIImage(named: "car-plug", in: Bundle.module, compatibleWith: nil)!
   public static let `carTaxiFront`: UIImage = UIImage(named: "car-taxi-front", in: Bundle.module, compatibleWith: nil)!
+  public static let `carZap`: UIImage = UIImage(named: "car-zap", in: Bundle.module, compatibleWith: nil)!
   public static let `car`: UIImage = UIImage(named: "car", in: Bundle.module, compatibleWith: nil)!
   public static let `caravan`: UIImage = UIImage(named: "caravan", in: Bundle.module, compatibleWith: nil)!
   public static let `cardSim`: UIImage = UIImage(named: "card-sim", in: Bundle.module, compatibleWith: nil)!
@@ -1964,6 +1970,7 @@ extension Lucide {
   public static let `tabletSmartphone`: UIImage = UIImage(named: "tablet-smartphone", in: Bundle.module, compatibleWith: nil)!
   public static let `tablet`: UIImage = UIImage(named: "tablet", in: Bundle.module, compatibleWith: nil)!
   public static let `tablets`: UIImage = UIImage(named: "tablets", in: Bundle.module, compatibleWith: nil)!
+  public static let `tagCog`: UIImage = UIImage(named: "tag-cog", in: Bundle.module, compatibleWith: nil)!
   public static let `tagPlus`: UIImage = UIImage(named: "tag-plus", in: Bundle.module, compatibleWith: nil)!
   public static let `tagX`: UIImage = UIImage(named: "tag-x", in: Bundle.module, compatibleWith: nil)!
   public static let `tag`: UIImage = UIImage(named: "tag", in: Bundle.module, compatibleWith: nil)!
@@ -2081,6 +2088,7 @@ extension Lucide {
   public static let `usbCPort`: UIImage = UIImage(named: "usb-c-port", in: Bundle.module, compatibleWith: nil)!
   public static let `usb`: UIImage = UIImage(named: "usb", in: Bundle.module, compatibleWith: nil)!
   public static let `userCheck`: UIImage = UIImage(named: "user-check", in: Bundle.module, compatibleWith: nil)!
+  public static let `userClock`: UIImage = UIImage(named: "user-clock", in: Bundle.module, compatibleWith: nil)!
   public static let `userCog`: UIImage = UIImage(named: "user-cog", in: Bundle.module, compatibleWith: nil)!
   public static let `userExclamationPoint`: UIImage = UIImage(named: "user-exclamation-point", in: Bundle.module, compatibleWith: nil)!
   public static let `userGroup`: UIImage = UIImage(named: "user-group", in: Bundle.module, compatibleWith: nil)!

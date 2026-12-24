@@ -141,6 +141,7 @@ extension Lucide {
   public static let `badgeInfo`: NSImage = Bundle.module.image(forResource: "badge-info")!
   public static let `badgeJapaneseYen`: NSImage = Bundle.module.image(forResource: "badge-japanese-yen")!
   public static let `badgeMinus`: NSImage = Bundle.module.image(forResource: "badge-minus")!
+  public static let `badgeOff`: NSImage = Bundle.module.image(forResource: "badge-off")!
   public static let `badgePercent`: NSImage = Bundle.module.image(forResource: "badge-percent")!
   public static let `badgePlus`: NSImage = Bundle.module.image(forResource: "badge-plus")!
   public static let `badgePoundSterling`: NSImage = Bundle.module.image(forResource: "badge-pound-sterling")!
@@ -318,7 +319,10 @@ extension Lucide {
   public static let `calendarChevronsRight`: NSImage = Bundle.module.image(forResource: "calendar-chevrons-right")!
   public static let `calendarClock`: NSImage = Bundle.module.image(forResource: "calendar-clock")!
   public static let `calendarCog`: NSImage = Bundle.module.image(forResource: "calendar-cog")!
+  public static let `calendarDayFirst`: NSImage = Bundle.module.image(forResource: "calendar-day-first")!
+  public static let `calendarDayLast`: NSImage = Bundle.module.image(forResource: "calendar-day-last")!
   public static let `calendarDays`: NSImage = Bundle.module.image(forResource: "calendar-days")!
+  public static let `calendarDot`: NSImage = Bundle.module.image(forResource: "calendar-dot")!
   public static let `calendarFold`: NSImage = Bundle.module.image(forResource: "calendar-fold")!
   public static let `calendarHeart`: NSImage = Bundle.module.image(forResource: "calendar-heart")!
   public static let `calendarMinus2`: NSImage = Bundle.module.image(forResource: "calendar-minus-2")!
@@ -350,7 +354,9 @@ extension Lucide {
   public static let `captions`: NSImage = Bundle.module.image(forResource: "captions")!
   public static let `carBattery`: NSImage = Bundle.module.image(forResource: "car-battery")!
   public static let `carFront`: NSImage = Bundle.module.image(forResource: "car-front")!
+  public static let `carPlug`: NSImage = Bundle.module.image(forResource: "car-plug")!
   public static let `carTaxiFront`: NSImage = Bundle.module.image(forResource: "car-taxi-front")!
+  public static let `carZap`: NSImage = Bundle.module.image(forResource: "car-zap")!
   public static let `car`: NSImage = Bundle.module.image(forResource: "car")!
   public static let `caravan`: NSImage = Bundle.module.image(forResource: "caravan")!
   public static let `cardSim`: NSImage = Bundle.module.image(forResource: "card-sim")!
@@ -1964,6 +1970,7 @@ extension Lucide {
   public static let `tabletSmartphone`: NSImage = Bundle.module.image(forResource: "tablet-smartphone")!
   public static let `tablet`: NSImage = Bundle.module.image(forResource: "tablet")!
   public static let `tablets`: NSImage = Bundle.module.image(forResource: "tablets")!
+  public static let `tagCog`: NSImage = Bundle.module.image(forResource: "tag-cog")!
   public static let `tagPlus`: NSImage = Bundle.module.image(forResource: "tag-plus")!
   public static let `tagX`: NSImage = Bundle.module.image(forResource: "tag-x")!
   public static let `tag`: NSImage = Bundle.module.image(forResource: "tag")!
@@ -2081,6 +2088,7 @@ extension Lucide {
   public static let `usbCPort`: NSImage = Bundle.module.image(forResource: "usb-c-port")!
   public static let `usb`: NSImage = Bundle.module.image(forResource: "usb")!
   public static let `userCheck`: NSImage = Bundle.module.image(forResource: "user-check")!
+  public static let `userClock`: NSImage = Bundle.module.image(forResource: "user-clock")!
   public static let `userCog`: NSImage = Bundle.module.image(forResource: "user-cog")!
   public static let `userExclamationPoint`: NSImage = Bundle.module.image(forResource: "user-exclamation-point")!
   public static let `userGroup`: NSImage = Bundle.module.image(forResource: "user-group")!
