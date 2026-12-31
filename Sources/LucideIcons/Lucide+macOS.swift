@@ -2050,6 +2050,7 @@ extension Lucide {
   public static let `transgender`: NSImage = Bundle.module.image(forResource: "transgender")!
   public static let `trashLeaf`: NSImage = Bundle.module.image(forResource: "trash-leaf")!
   public static let `trashOff`: NSImage = Bundle.module.image(forResource: "trash-off")!
+  public static let `trashRotateCcw`: NSImage = Bundle.module.image(forResource: "trash-rotate-ccw")!
   public static let `trash`: NSImage = Bundle.module.image(forResource: "trash")!
   public static let `treeDeciduous`: NSImage = Bundle.module.image(forResource: "tree-deciduous")!
   public static let `treePalm`: NSImage = Bundle.module.image(forResource: "tree-palm")!
@@ -2121,7 +2122,9 @@ extension Lucide {
   public static let `userX`: NSImage = Bundle.module.image(forResource: "user-x")!
   public static let `user`: NSImage = Bundle.module.image(forResource: "user")!
   public static let `usersCollaboration`: NSImage = Bundle.module.image(forResource: "users-collaboration")!
+  public static let `usersPlus`: NSImage = Bundle.module.image(forResource: "users-plus")!
   public static let `usersRoundCollaboration`: NSImage = Bundle.module.image(forResource: "users-round-collaboration")!
+  public static let `usersRoundPlus`: NSImage = Bundle.module.image(forResource: "users-round-plus")!
   public static let `usersRound`: NSImage = Bundle.module.image(forResource: "users-round")!
   public static let `users`: NSImage = Bundle.module.image(forResource: "users")!
   public static let `utensilsCrossed`: NSImage = Bundle.module.image(forResource: "utensils-crossed")!

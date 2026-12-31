@@ -2050,6 +2050,7 @@ extension Lucide {
   public static let `transgender`: UIImage = UIImage(named: "transgender", in: Bundle.module, compatibleWith: nil)!
   public static let `trashLeaf`: UIImage = UIImage(named: "trash-leaf", in: Bundle.module, compatibleWith: nil)!
   public static let `trashOff`: UIImage = UIImage(named: "trash-off", in: Bundle.module, compatibleWith: nil)!
+  public static let `trashRotateCcw`: UIImage = UIImage(named: "trash-rotate-ccw", in: Bundle.module, compatibleWith: nil)!
   public static let `trash`: UIImage = UIImage(named: "trash", in: Bundle.module, compatibleWith: nil)!
   public static let `treeDeciduous`: UIImage = UIImage(named: "tree-deciduous", in: Bundle.module, compatibleWith: nil)!
   public static let `treePalm`: UIImage = UIImage(named: "tree-palm", in: Bundle.module, compatibleWith: nil)!
@@ -2121,7 +2122,9 @@ extension Lucide {
   public static let `userX`: UIImage = UIImage(named: "user-x", in: Bundle.module, compatibleWith: nil)!
   public static let `user`: UIImage = UIImage(named: "user", in: Bundle.module, compatibleWith: nil)!
   public static let `usersCollaboration`: UIImage = UIImage(named: "users-collaboration", in: Bundle.module, compatibleWith: nil)!
+  public static let `usersPlus`: UIImage = UIImage(named: "users-plus", in: Bundle.module, compatibleWith: nil)!
   public static let `usersRoundCollaboration`: UIImage = UIImage(named: "users-round-collaboration", in: Bundle.module, compatibleWith: nil)!
+  public static let `usersRoundPlus`: UIImage = UIImage(named: "users-round-plus", in: Bundle.module, compatibleWith: nil)!
   public static let `usersRound`: UIImage = UIImage(named: "users-round", in: Bundle.module, compatibleWith: nil)!
   public static let `users`: UIImage = UIImage(named: "users", in: Bundle.module, compatibleWith: nil)!
   public static let `utensilsCrossed`: UIImage = UIImage(named: "utensils-crossed", in: Bundle.module, compatibleWith: nil)!
