@@ -110,6 +110,7 @@ extension Lucide {
   public static let `arrowsFromAxisDashedVertical`: NSImage = Bundle.module.image(forResource: "arrows-from-axis-dashed-vertical")!
   public static let `arrowsFromAxisHorizontal`: NSImage = Bundle.module.image(forResource: "arrows-from-axis-horizontal")!
   public static let `arrowsFromAxisVertical`: NSImage = Bundle.module.image(forResource: "arrows-from-axis-vertical")!
+  public static let `arrowsOutVerticalInHorizontal`: NSImage = Bundle.module.image(forResource: "arrows-out-vertical-in-horizontal")!
   public static let `arrowsToAxisDashedHorizontal`: NSImage = Bundle.module.image(forResource: "arrows-to-axis-dashed-horizontal")!
   public static let `arrowsToAxisDashedVertical`: NSImage = Bundle.module.image(forResource: "arrows-to-axis-dashed-vertical")!
   public static let `arrowsToAxisHorizontal`: NSImage = Bundle.module.image(forResource: "arrows-to-axis-horizontal")!
@@ -159,6 +160,7 @@ extension Lucide {
   public static let `banana`: NSImage = Bundle.module.image(forResource: "banana")!
   public static let `bandage`: NSImage = Bundle.module.image(forResource: "bandage")!
   public static let `bangladeshiTaka`: NSImage = Bundle.module.image(forResource: "bangladeshi-taka")!
+  public static let `banknoteArrowBendUpLeft`: NSImage = Bundle.module.image(forResource: "banknote-arrow-bend-up-left")!
   public static let `banknoteArrowDown`: NSImage = Bundle.module.image(forResource: "banknote-arrow-down")!
   public static let `banknoteArrowUp`: NSImage = Bundle.module.image(forResource: "banknote-arrow-up")!
   public static let `banknoteCheck`: NSImage = Bundle.module.image(forResource: "banknote-check")!
@@ -576,6 +578,7 @@ extension Lucide {
   public static let `clockX`: NSImage = Bundle.module.image(forResource: "clock-x")!
   public static let `clock`: NSImage = Bundle.module.image(forResource: "clock")!
   public static let `closedCaption`: NSImage = Bundle.module.image(forResource: "closed-caption")!
+  public static let `clothesIron`: NSImage = Bundle.module.image(forResource: "clothes-iron")!
   public static let `cloudBackup`: NSImage = Bundle.module.image(forResource: "cloud-backup")!
   public static let `cloudCheck`: NSImage = Bundle.module.image(forResource: "cloud-check")!
   public static let `cloudCog`: NSImage = Bundle.module.image(forResource: "cloud-cog")!
@@ -871,6 +874,7 @@ extension Lucide {
   public static let `folderLock`: NSImage = Bundle.module.image(forResource: "folder-lock")!
   public static let `folderMinus`: NSImage = Bundle.module.image(forResource: "folder-minus")!
   public static let `folderNetwork`: NSImage = Bundle.module.image(forResource: "folder-network")!
+  public static let `folderOff`: NSImage = Bundle.module.image(forResource: "folder-off")!
   public static let `folderOpenDot`: NSImage = Bundle.module.image(forResource: "folder-open-dot")!
   public static let `folderOpen`: NSImage = Bundle.module.image(forResource: "folder-open")!
   public static let `folderOutput`: NSImage = Bundle.module.image(forResource: "folder-output")!
@@ -1260,6 +1264,8 @@ extension Lucide {
   public static let `marsStroke`: NSImage = Bundle.module.image(forResource: "mars-stroke")!
   public static let `mars`: NSImage = Bundle.module.image(forResource: "mars")!
   public static let `martini`: NSImage = Bundle.module.image(forResource: "martini")!
+  public static let `materialRollOff`: NSImage = Bundle.module.image(forResource: "material-roll-off")!
+  public static let `materialRoll`: NSImage = Bundle.module.image(forResource: "material-roll")!
   public static let `maximize2`: NSImage = Bundle.module.image(forResource: "maximize-2")!
   public static let `maximize`: NSImage = Bundle.module.image(forResource: "maximize")!
   public static let `medal`: NSImage = Bundle.module.image(forResource: "medal")!
@@ -1738,6 +1744,7 @@ extension Lucide {
   public static let `slidersHorizontal`: NSImage = Bundle.module.image(forResource: "sliders-horizontal")!
   public static let `slidersVertical`: NSImage = Bundle.module.image(forResource: "sliders-vertical")!
   public static let `smartphoneCharging`: NSImage = Bundle.module.image(forResource: "smartphone-charging")!
+  public static let `smartphoneMusic`: NSImage = Bundle.module.image(forResource: "smartphone-music")!
   public static let `smartphoneNfc`: NSImage = Bundle.module.image(forResource: "smartphone-nfc")!
   public static let `smartphoneUserRound`: NSImage = Bundle.module.image(forResource: "smartphone-user-round")!
   public static let `smartphone`: NSImage = Bundle.module.image(forResource: "smartphone")!
@@ -2000,6 +2007,7 @@ extension Lucide {
   public static let `textCursorInput`: NSImage = Bundle.module.image(forResource: "text-cursor-input")!
   public static let `textCursor`: NSImage = Bundle.module.image(forResource: "text-cursor")!
   public static let `textInitial`: NSImage = Bundle.module.image(forResource: "text-initial")!
+  public static let `textMargins`: NSImage = Bundle.module.image(forResource: "text-margins")!
   public static let `textPen`: NSImage = Bundle.module.image(forResource: "text-pen")!
   public static let `textQuote`: NSImage = Bundle.module.image(forResource: "text-quote")!
   public static let `textSearch`: NSImage = Bundle.module.image(forResource: "text-search")!
@@ -2163,6 +2171,11 @@ extension Lucide {
   public static let `wandSparkles`: NSImage = Bundle.module.image(forResource: "wand-sparkles")!
   public static let `wand`: NSImage = Bundle.module.image(forResource: "wand")!
   public static let `wardrobe`: NSImage = Bundle.module.image(forResource: "wardrobe")!
+  public static let `warehouseArrowDown`: NSImage = Bundle.module.image(forResource: "warehouse-arrow-down")!
+  public static let `warehouseArrowUp`: NSImage = Bundle.module.image(forResource: "warehouse-arrow-up")!
+  public static let `warehouseLock`: NSImage = Bundle.module.image(forResource: "warehouse-lock")!
+  public static let `warehouseOpened`: NSImage = Bundle.module.image(forResource: "warehouse-opened")!
+  public static let `warehousePlug`: NSImage = Bundle.module.image(forResource: "warehouse-plug")!
   public static let `warehouseWaves`: NSImage = Bundle.module.image(forResource: "warehouse-waves")!
   public static let `warehouse`: NSImage = Bundle.module.image(forResource: "warehouse")!
   public static let `washingMachine`: NSImage = Bundle.module.image(forResource: "washing-machine")!

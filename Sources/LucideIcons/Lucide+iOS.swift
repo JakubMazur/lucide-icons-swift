@@ -110,6 +110,7 @@ extension Lucide {
   public static let `arrowsFromAxisDashedVertical`: UIImage = UIImage(named: "arrows-from-axis-dashed-vertical", in: Bundle.module, compatibleWith: nil)!
   public static let `arrowsFromAxisHorizontal`: UIImage = UIImage(named: "arrows-from-axis-horizontal", in: Bundle.module, compatibleWith: nil)!
   public static let `arrowsFromAxisVertical`: UIImage = UIImage(named: "arrows-from-axis-vertical", in: Bundle.module, compatibleWith: nil)!
+  public static let `arrowsOutVerticalInHorizontal`: UIImage = UIImage(named: "arrows-out-vertical-in-horizontal", in: Bundle.module, compatibleWith: nil)!
   public static let `arrowsToAxisDashedHorizontal`: UIImage = UIImage(named: "arrows-to-axis-dashed-horizontal", in: Bundle.module, compatibleWith: nil)!
   public static let `arrowsToAxisDashedVertical`: UIImage = UIImage(named: "arrows-to-axis-dashed-vertical", in: Bundle.module, compatibleWith: nil)!
   public static let `arrowsToAxisHorizontal`: UIImage = UIImage(named: "arrows-to-axis-horizontal", in: Bundle.module, compatibleWith: nil)!
@@ -159,6 +160,7 @@ extension Lucide {
   public static let `banana`: UIImage = UIImage(named: "banana", in: Bundle.module, compatibleWith: nil)!
   public static let `bandage`: UIImage = UIImage(named: "bandage", in: Bundle.module, compatibleWith: nil)!
   public static let `bangladeshiTaka`: UIImage = UIImage(named: "bangladeshi-taka", in: Bundle.module, compatibleWith: nil)!
+  public static let `banknoteArrowBendUpLeft`: UIImage = UIImage(named: "banknote-arrow-bend-up-left", in: Bundle.module, compatibleWith: nil)!
   public static let `banknoteArrowDown`: UIImage = UIImage(named: "banknote-arrow-down", in: Bundle.module, compatibleWith: nil)!
   public static let `banknoteArrowUp`: UIImage = UIImage(named: "banknote-arrow-up", in: Bundle.module, compatibleWith: nil)!
   public static let `banknoteCheck`: UIImage = UIImage(named: "banknote-check", in: Bundle.module, compatibleWith: nil)!
@@ -576,6 +578,7 @@ extension Lucide {
   public static let `clockX`: UIImage = UIImage(named: "clock-x", in: Bundle.module, compatibleWith: nil)!
   public static let `clock`: UIImage = UIImage(named: "clock", in: Bundle.module, compatibleWith: nil)!
   public static let `closedCaption`: UIImage = UIImage(named: "closed-caption", in: Bundle.module, compatibleWith: nil)!
+  public static let `clothesIron`: UIImage = UIImage(named: "clothes-iron", in: Bundle.module, compatibleWith: nil)!
   public static let `cloudBackup`: UIImage = UIImage(named: "cloud-backup", in: Bundle.module, compatibleWith: nil)!
   public static let `cloudCheck`: UIImage = UIImage(named: "cloud-check", in: Bundle.module, compatibleWith: nil)!
   public static let `cloudCog`: UIImage = UIImage(named: "cloud-cog", in: Bundle.module, compatibleWith: nil)!
@@ -871,6 +874,7 @@ extension Lucide {
   public static let `folderLock`: UIImage = UIImage(named: "folder-lock", in: Bundle.module, compatibleWith: nil)!
   public static let `folderMinus`: UIImage = UIImage(named: "folder-minus", in: Bundle.module, compatibleWith: nil)!
   public static let `folderNetwork`: UIImage = UIImage(named: "folder-network", in: Bundle.module, compatibleWith: nil)!
+  public static let `folderOff`: UIImage = UIImage(named: "folder-off", in: Bundle.module, compatibleWith: nil)!
   public static let `folderOpenDot`: UIImage = UIImage(named: "folder-open-dot", in: Bundle.module, compatibleWith: nil)!
   public static let `folderOpen`: UIImage = UIImage(named: "folder-open", in: Bundle.module, compatibleWith: nil)!
   public static let `folderOutput`: UIImage = UIImage(named: "folder-output", in: Bundle.module, compatibleWith: nil)!
@@ -1260,6 +1264,8 @@ extension Lucide {
   public static let `marsStroke`: UIImage = UIImage(named: "mars-stroke", in: Bundle.module, compatibleWith: nil)!
   public static let `mars`: UIImage = UIImage(named: "mars", in: Bundle.module, compatibleWith: nil)!
   public static let `martini`: UIImage = UIImage(named: "martini", in: Bundle.module, compatibleWith: nil)!
+  public static let `materialRollOff`: UIImage = UIImage(named: "material-roll-off", in: Bundle.module, compatibleWith: nil)!
+  public static let `materialRoll`: UIImage = UIImage(named: "material-roll", in: Bundle.module, compatibleWith: nil)!
   public static let `maximize2`: UIImage = UIImage(named: "maximize-2", in: Bundle.module, compatibleWith: nil)!
   public static let `maximize`: UIImage = UIImage(named: "maximize", in: Bundle.module, compatibleWith: nil)!
   public static let `medal`: UIImage = UIImage(named: "medal", in: Bundle.module, compatibleWith: nil)!
@@ -1738,6 +1744,7 @@ extension Lucide {
   public static let `slidersHorizontal`: UIImage = UIImage(named: "sliders-horizontal", in: Bundle.module, compatibleWith: nil)!
   public static let `slidersVertical`: UIImage = UIImage(named: "sliders-vertical", in: Bundle.module, compatibleWith: nil)!
   public static let `smartphoneCharging`: UIImage = UIImage(named: "smartphone-charging", in: Bundle.module, compatibleWith: nil)!
+  public static let `smartphoneMusic`: UIImage = UIImage(named: "smartphone-music", in: Bundle.module, compatibleWith: nil)!
   public static let `smartphoneNfc`: UIImage = UIImage(named: "smartphone-nfc", in: Bundle.module, compatibleWith: nil)!
   public static let `smartphoneUserRound`: UIImage = UIImage(named: "smartphone-user-round", in: Bundle.module, compatibleWith: nil)!
   public static let `smartphone`: UIImage = UIImage(named: "smartphone", in: Bundle.module, compatibleWith: nil)!
@@ -2000,6 +2007,7 @@ extension Lucide {
   public static let `textCursorInput`: UIImage = UIImage(named: "text-cursor-input", in: Bundle.module, compatibleWith: nil)!
   public static let `textCursor`: UIImage = UIImage(named: "text-cursor", in: Bundle.module, compatibleWith: nil)!
   public static let `textInitial`: UIImage = UIImage(named: "text-initial", in: Bundle.module, compatibleWith: nil)!
+  public static let `textMargins`: UIImage = UIImage(named: "text-margins", in: Bundle.module, compatibleWith: nil)!
   public static let `textPen`: UIImage = UIImage(named: "text-pen", in: Bundle.module, compatibleWith: nil)!
   public static let `textQuote`: UIImage = UIImage(named: "text-quote", in: Bundle.module, compatibleWith: nil)!
   public static let `textSearch`: UIImage = UIImage(named: "text-search", in: Bundle.module, compatibleWith: nil)!
@@ -2163,6 +2171,11 @@ extension Lucide {
   public static let `wandSparkles`: UIImage = UIImage(named: "wand-sparkles", in: Bundle.module, compatibleWith: nil)!
   public static let `wand`: UIImage = UIImage(named: "wand", in: Bundle.module, compatibleWith: nil)!
   public static let `wardrobe`: UIImage = UIImage(named: "wardrobe", in: Bundle.module, compatibleWith: nil)!
+  public static let `warehouseArrowDown`: UIImage = UIImage(named: "warehouse-arrow-down", in: Bundle.module, compatibleWith: nil)!
+  public static let `warehouseArrowUp`: UIImage = UIImage(named: "warehouse-arrow-up", in: Bundle.module, compatibleWith: nil)!
+  public static let `warehouseLock`: UIImage = UIImage(named: "warehouse-lock", in: Bundle.module, compatibleWith: nil)!
+  public static let `warehouseOpened`: UIImage = UIImage(named: "warehouse-opened", in: Bundle.module, compatibleWith: nil)!
+  public static let `warehousePlug`: UIImage = UIImage(named: "warehouse-plug", in: Bundle.module, compatibleWith: nil)!
   public static let `warehouseWaves`: UIImage = UIImage(named: "warehouse-waves", in: Bundle.module, compatibleWith: nil)!
   public static let `warehouse`: UIImage = UIImage(named: "warehouse", in: Bundle.module, compatibleWith: nil)!
   public static let `washingMachine`: UIImage = UIImage(named: "washing-machine", in: Bundle.module, compatibleWith: nil)!
